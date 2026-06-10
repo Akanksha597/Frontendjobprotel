@@ -1,0 +1,168 @@
+.govFooter {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(
+    135deg,
+    #041c4a,
+    #0a2d7c,
+    #123d99
+  );
+}
+
+.footerTop {
+  padding: 80px 0 50px;
+}
+
+.footerWidget h3 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.footerWidget h4 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #fff;
+  position: relative;
+}
+
+.footerWidget h4::after {
+  content: "";
+  width: 50px;
+  height: 3px;
+  background: #00d084;
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+}
+
+.footerWidget p {
+  color: rgba(255,255,255,0.8);
+  line-height: 1.8;
+}
+
+.footerWidget ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footerWidget ul li {
+  margin-bottom: 15px;
+}
+
+.footerWidget ul li a {
+  text-decoration: none;
+  color: rgba(255,255,255,0.85);
+  transition: .3s;
+}
+
+.footerWidget ul li a:hover {
+  color: #00d084;
+  padding-left: 8px;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.socialIcons a {
+  width: 45px;
+  height: 45px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: .3s;
+  font-size: 18px;
+}
+
+.socialIcons a:hover {
+  background: #00d084;
+  transform: translateY(-5px);
+}
+
+.contactItem {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+  color: rgba(255,255,255,0.85);
+}
+
+.contactItem svg {
+  color: #00d084;
+  margin-top: 5px;
+}
+
+.footerBottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding: 20px 0;
+  text-align: center;
+}
+
+.footerBottom p {
+  margin: 0;
+  color: rgba(255,255,255,0.8);
+}
+
+.govFooter::before {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 50%;
+  top: -150px;
+  left: -150px;
+}
+
+.govFooter::after {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 50%;
+  bottom: -150px;
+  right: -150px;
+}
+
+@media (max-width: 991px) {
+  .footerTop {
+    padding: 60px 0 30px;
+  }
+
+  .footerWidget h3 {
+    font-size: 28px;
+  }
+
+  .footerWidget h4 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .footerTop {
+    text-align: center;
+  }
+
+  .footerWidget h4::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .contactItem {
+    justify-content: center;
+  }
+
+  .socialIcons {
+    justify-content: center;
+  }
+}

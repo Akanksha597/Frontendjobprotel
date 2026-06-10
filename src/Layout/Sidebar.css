@@ -1,0 +1,131 @@
+/* Sidebar */
+.sidebar {
+  background: #ffffff !important;
+  border-right: 1px solid #e5e7eb;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+/* Logo */
+.logo-box {
+  text-align: center;
+  padding: 20px;
+}
+
+.logo {
+  width: 140px;
+  transition: 0.3s;
+}
+
+.logo.collapsed {
+  width: 40px;
+}
+
+/* Header */
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Header Right */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Profile Trigger */
+.profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.profile-name {
+  font-weight: 500;
+}
+
+/* ===== Modern Profile Dropdown ===== */
+
+.modern-profile-dropdown {
+  width: 280px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  padding: 18px;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.modern-profile-top {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.modern-avatar {
+  background: linear-gradient(135deg, #4f46e5, #9333ea);
+}
+
+.modern-user-info h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.modern-user-info p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.modern-divider {
+  height: 1px;
+  background: #f0f0f0;
+  margin: 16px 0;
+}
+
+.modern-profile-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.modern-action-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 14px;
+  color: #333;
+}
+
+.modern-action-item:hover {
+  background: #f5f7ff;
+  color: #4f46e5;
+}
+
+.modern-action-item.logout:hover {
+  background: #fff1f1;
+  color: #e11d48;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
